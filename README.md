@@ -2,9 +2,13 @@
 
 Browser, API and database tests for an online shop, built with **Robot Framework**, **Python** and **Selenium**.
 
-25 automated tests · page objects · data-driven tests · custom Python keywords · JSON contract checks · parallel runs · GitHub Actions
+29 automated tests · page objects · data-driven tests · custom Python keywords · JSON contract checks · parallel runs · GitHub Actions
 
 ![Robot Framework report: 25 of 25 tests passed](docs/images/report.png)
+
+## About this project
+
+This is my practice project for learning QA test automation. The demo shop and the first 25 tests were created with AI assistance. I am adding more tests step by step, with AI guidance, starting with login and logout in [my_first_test.robot](tests/ui/my_first_test.robot).
 
 ## What it shows
 
