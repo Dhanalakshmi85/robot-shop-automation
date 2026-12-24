@@ -1,0 +1,4 @@
+[tool.robocop.lint]
+# DOC01, DOC02: names already say what short keywords and tests do.
+# VAR06: ${HEADERS} is set per test on purpose, so each test has its own user.
+ignore = ["DOC01", "DOC02", "VAR06"]

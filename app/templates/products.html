@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Products{% endblock %}
+{% block content %}
+<div class="row">
+  <h1>Products</h1>
+  <label>Sort by
+    <select data-testid="sort">
+      <option value="id">Featured</option>
+      <option value="price_asc">Price: low to high</option>
+      <option value="price_desc">Price: high to low</option>
+    </select>
+  </label>
+</div>
+<div class="grid" data-testid="product-list"></div>
+{% endblock %}
+{% block script %}startProducts();{% endblock %}

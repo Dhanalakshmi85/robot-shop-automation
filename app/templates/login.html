@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Log in{% endblock %}
+{% block nav %}{% endblock %}
+{% block content %}
+<form class="panel" data-testid="login-form" novalidate>
+  <h1>Log in</h1>
+  <label>Username <input name="username" data-testid="username" autocomplete="username"></label>
+  <label>Password <input name="password" type="password" data-testid="password" autocomplete="current-password"></label>
+  <p class="error" role="alert" data-testid="error"></p>
+  <button data-testid="login">Log in</button>
+</form>
+{% endblock %}
+{% block script %}startLogin();{% endblock %}

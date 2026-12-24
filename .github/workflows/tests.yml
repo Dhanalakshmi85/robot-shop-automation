@@ -1,0 +1,31 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check code style
+        run: robocop check .
+      - name: Run all tests
+        run: python run_tests.py --parallel
+      - name: Save the report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: robot-report
+          path: results/

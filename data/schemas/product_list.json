@@ -1,0 +1,16 @@
+{
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "icon", "price", "stock"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string", "minLength": 1 },
+      "icon": { "type": "string" },
+      "price": { "type": "number", "exclusiveMinimum": 0 },
+      "stock": { "type": "integer", "minimum": 0 }
+    }
+  }
+}

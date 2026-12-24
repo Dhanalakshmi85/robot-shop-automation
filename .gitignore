@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+results/
+*.db
+.pabotsuitenames
+.robocop_cache/

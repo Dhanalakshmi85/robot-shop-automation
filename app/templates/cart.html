@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Cart{% endblock %}
+{% block content %}
+<section data-testid="cart">
+  <h1>Your cart</h1>
+  <div data-testid="cart-items"></div>
+  <p class="total">Total: <span data-testid="cart-total"></span></p>
+  <form class="panel" data-testid="checkout-form" novalidate>
+    <h2>Checkout</h2>
+    <label>Full name <input name="name" data-testid="name"></label>
+    <label>Address <input name="address" data-testid="address"></label>
+    <p class="error" role="alert" data-testid="error"></p>
+    <button data-testid="place-order">Place order</button>
+  </form>
+</section>
+<section class="panel" data-testid="confirmation" hidden>
+  <h1>Thank you for your order</h1>
+  <p>Order number: <span data-testid="order-id"></span></p>
+  <p>Total paid: <span data-testid="order-total"></span></p>
+</section>
+{% endblock %}
+{% block script %}startCart();{% endblock %}

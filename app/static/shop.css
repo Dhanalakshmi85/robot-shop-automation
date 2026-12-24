@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #1c2733; background: #f4f6f8; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; background: #12344d; color: #fff; }
+nav { display: flex; gap: 20px; align-items: center; }
+nav a { color: #fff; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #0b6e69; color: #fff; font: inherit; cursor: pointer; }
+button.plain { background: none; text-decoration: underline; padding: 0; }
+input, select { font: inherit; padding: 8px; border: 1px solid #8896a3; border-radius: 6px; }
+label input { display: block; width: 100%; margin-bottom: 12px; }
+.panel { max-width: 420px; background: #fff; padding: 24px; border-radius: 10px; margin: 24px auto; }
+.row, .item { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.item { background: #fff; padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; }
+.item .name { flex: 1; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 10px; padding: 20px; text-align: center; }
+.icon { font-size: 44px; }
+.badge { background: #fff; color: #12344d; border-radius: 10px; padding: 0 8px; }
+.error { color: #b3261e; min-height: 1.5em; margin: 0 0 8px; }
+.total { font-size: 1.25rem; font-weight: 600; text-align: right; }
